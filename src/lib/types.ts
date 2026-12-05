@@ -20,6 +20,8 @@ export type Site = {
   legalName: string;
   title: string;
   designations: string[];
+  positioning: string;
+  tagline: string;
   phoneDisplay: string;
   phoneHref: string;
   email: string;
@@ -109,6 +111,57 @@ export type Post = {
   date: string;
   excerpt: string;
   body: string;
+};
+
+export type AboutPage = {
+  heading: string;
+  paragraphs: string[];
+};
+
+export type CoachingOffer = {
+  title: string;
+  summary: string;
+  premium: boolean;
+  href: string;
+  todo: string;
+};
+
+export type CoachingProduct = {
+  title: string;
+  href: string;
+  todo: string;
+};
+
+export type Coaching = {
+  positioning: string;
+  tagline: string;
+  heading: string;
+  intro: string;
+  mission: string;
+  promise: string;
+  values: { name: string; text: string }[];
+  sessions: CoachingOffer[];
+  guide: {
+    title: string;
+    text: string;
+    label: string;
+    href: string;
+    todo: string;
+  };
+  products: CoachingProduct[];
+  community: {
+    name: string;
+    description: string;
+    label: string;
+    href: string;
+    todo: string;
+  };
+  note: {
+    heading: string;
+    lead: string;
+    paragraphs: string[];
+    footnote: string;
+  };
 };
 
 export type Video = {

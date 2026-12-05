@@ -2,7 +2,9 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import matter from "gray-matter";
 import type {
+  AboutPage,
   Cause,
+  Coaching,
   Guide,
   Listing,
   ListingPhoto,
@@ -186,6 +188,16 @@ async function loadVideos(): Promise<Video[]> {
 export async function getSite(): Promise<Site> {
   "use cache";
   return readJson<Site>("site.json");
+}
+
+export async function getAbout(): Promise<AboutPage> {
+  "use cache";
+  return readJson<AboutPage>("about.json");
+}
+
+export async function getCoaching(): Promise<Coaching> {
+  "use cache";
+  return readJson<Coaching>("coaching.json");
 }
 
 export async function getServices(): Promise<Service[]> {

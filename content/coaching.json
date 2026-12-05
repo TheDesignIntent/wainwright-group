@@ -1,0 +1,111 @@
+{
+  "positioning": "Broker • Entrepreneur • Growth Coach",
+  "tagline": "Build Your Business. Design Your Life.",
+  "heading": "Broker • Entrepreneur • Growth Coach",
+  "intro": "Helping agents build profitable businesses, attract more clients, master their time, and create a life they love through proven systems, mentorship, and community.",
+  "mission": "Helping agents build profitable businesses, master their time, and create a life they love through proven systems, mentorship, and community.",
+  "promise": "To help agents stop feeling overwhelmed, gain clarity, implement systems, increase profitability, and design a business that supports the life they truly want.",
+  "values": [
+    {
+      "name": "Freedom",
+      "text": "A business that leaves room for the rest of your life."
+    },
+    {
+      "name": "Growth",
+      "text": "Skill you can practice, not a sprint you have to survive."
+    },
+    {
+      "name": "Community",
+      "text": "Learn with people who share what actually works."
+    },
+    {
+      "name": "Systems",
+      "text": "Repeatable ways to serve clients and protect your time."
+    },
+    {
+      "name": "Life by Design",
+      "text": "The calendar follows the life you want, not the other way around."
+    }
+  ],
+  "sessions": [
+    {
+      "title": "Create More Time Coaching Call",
+      "summary": "A focused conversation about where your hours go, and which systems give some of them back.",
+      "premium": false,
+      "href": "",
+      "todo": "TODO: Stan Store or Calendly URL for Create More Time Coaching Call"
+    },
+    {
+      "title": "Scale with a Team Coaching Call",
+      "summary": "A practical look at whether a team fits your business, and how to build one without losing the life you want.",
+      "premium": false,
+      "href": "",
+      "todo": "TODO: Stan Store or Calendly URL for Scale with a Team Coaching Call"
+    },
+    {
+      "title": "Design Your Life Strategy Session",
+      "summary": "Get clear on the life you want the business to support, then shape the work around that.",
+      "premium": false,
+      "href": "",
+      "todo": "TODO: Stan Store or Calendly URL for Design Your Life Strategy Session"
+    },
+    {
+      "title": "90-Minute Business Planning Intensive (Limited Availability • Books in Advance)",
+      "summary": "A longer working session to map the next season of your business. Limited availability. Books in advance.",
+      "premium": true,
+      "href": "",
+      "todo": "TODO: Stan Store or Calendly URL for the 90-Minute Business Planning Intensive"
+    }
+  ],
+  "guide": {
+    "title": "Free Time Freedom Guide",
+    "text": "A practical starting point for agents who want more control of their calendar. The guide is free. The link will be added here when it is ready.",
+    "label": "Download the Guide",
+    "href": "",
+    "todo": "TODO: URL for the Free Time Freedom Guide"
+  },
+  "products": [
+    {
+      "title": "Time Freedom for the Modern Agent",
+      "href": "",
+      "todo": "TODO: URL for Time Freedom for the Modern Agent"
+    },
+    {
+      "title": "Why Focus on a Niche?",
+      "href": "",
+      "todo": "TODO: URL for Why Focus on a Niche?"
+    },
+    {
+      "title": "New REALTOR® Fast Track Guide",
+      "href": "",
+      "todo": "TODO: URL for New REALTOR Fast Track Guide"
+    },
+    {
+      "title": "How to Talk to Any Client and Win",
+      "href": "",
+      "todo": "TODO: URL for How to Talk to Any Client and Win"
+    },
+    {
+      "title": "Building a Real Estate Team",
+      "href": "",
+      "todo": "TODO: URL for Building a Real Estate Team"
+    }
+  ],
+  "community": {
+    "name": "Build Your Business. Design Your Life.",
+    "description": "A community for ambitious real estate agents who want to build profitable businesses, master their time, create systems, and design a life they love. Learn. Collaborate. Grow.",
+    "label": "Join the Community",
+    "href": "",
+    "todo": "TODO: Facebook group URL"
+  },
+  "note": {
+    "heading": "A Note from Kat",
+    "lead": "Success leaves clues.",
+    "paragraphs": [
+      "One of the greatest lessons I learned over 23+ years in real estate is that success leaves clues. I didn't invent the systems, strategies, or ideas that have helped me build my business. I learned from top agents, brokers, coaches, entrepreneurs, and industry leaders who generously shared their knowledge and experience.",
+      "Throughout my career, I have studied what works, adapted it to my own style, and implemented it in my business. What I share with you is a collection of lessons, observations, and practices that have been influenced by many great mentors and professionals along the way.",
+      "My hope is that you'll do the same—learn, adapt, personalize, and build something uniquely your own."
+    ],
+    "footnote": "Disclaimer: The ideas, systems, and strategies shared here are inspired by the teachings, experiences, and contributions of countless agents, brokers, coaches, and business leaders I've learned from throughout my 23+ year career. I've adapted these concepts to fit my own business and encourage you to do the same."
+  }
+}

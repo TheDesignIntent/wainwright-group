@@ -31,7 +31,11 @@ export function SiteFooter({ site }: { site: Site }) {
     <footer className="bg-cedar-deep text-paper">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:py-16 lg:grid-cols-[1.3fr_1fr]">
         <div>
-          <p className="font-serif text-3xl tracking-tight sm:text-4xl">
+          <p className="font-heading text-sm font-bold tracking-wide text-gold">
+            {site.tagline}
+          </p>
+          <p className="mt-2 text-sm text-sage">{site.positioning}</p>
+          <p className="mt-6 font-heading text-3xl font-bold tracking-tight text-ivory sm:text-4xl">
             {brokerage.name}
           </p>
           <address className="mt-4 text-base leading-relaxed text-sand not-italic">
@@ -47,7 +51,7 @@ export function SiteFooter({ site }: { site: Site }) {
             </a>
           </address>
           <p className="mt-6 text-sm leading-relaxed text-sand">
-            {site.name}, {site.title}
+            {site.name}, {site.title}, {site.designations.join(", ")}
             <br />
             TREC License #{site.license}
             <br />

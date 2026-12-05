@@ -1,8 +1,10 @@
 {
   "name": "Kat Wainwright",
   "legalName": "Kathleen Wainwright",
-  "title": "Broker Associate",
-  "designations": ["CLHMS", "CRS"],
+  "title": "Broker",
+  "designations": ["CRS"],
+  "positioning": "Broker • Entrepreneur • Growth Coach",
+  "tagline": "Build Your Business. Design Your Life.",
   "phoneDisplay": "512-484-1324",
   "phoneHref": "tel:+15124841324",
   "email": "kat@bramlettpartners.com",
@@ -21,10 +23,8 @@
   },
   "quote": "What I love most about my job is seeing my clients win. There’s no better feeling than knowing I helped someone reach their goal and make their dreams a reality.",
   "bio": [
-    "For more than 20 years, I've helped hundreds of buyers, sellers, and investors successfully navigate one of life's biggest financial decisions. As an Associate Broker with over 700 successful transactions and more than $280 million in closed sales, I've earned a reputation for delivering exceptional results, straightforward advice, and an unwavering commitment to my clients.",
-    "My business has never been built on advertising—it has been built on relationships. The overwhelming majority of my clients come from referrals and repeat business, something I consider the highest compliment I could ever receive. When someone trusts me enough to recommend me to their family, friends, neighbors, or coworkers, I know I've done more than simply close a transaction—I’ve earned their confidence.",
-    "Austin isn't just where I work—it's home. My family has planted roots here, and over the past 20 years I've had the privilege of watching our city grow into one of the most vibrant and exciting places in the country. That local knowledge, combined with decades of market experience, allows me to help my clients make confident decisions whether they're purchasing their first home, relocating, investing, or preparing to sell.",
-    "When I'm not working with clients, you'll usually find me on a yoga mat, enjoying a great book, meeting friends or clients for coffee, spending time with my children and family, taking walks around Austin, paddling around Lady Bird Lake, or traveling with my best friend and husband, Tony."
+    "Kathleen Wainwright is a Texas Real Estate Broker and Certified Residential Specialist (CRS) with more than two decades of experience helping buyers, sellers, and investors achieve their real estate goals. Since beginning her career in 2005, Kathleen has built a reputation for professionalism, market expertise, strategic thinking, and unwavering client advocacy.",
+    "For Kathleen, real estate is more than a transaction—it is an opportunity to help people build wealth, create opportunity, and achieve their vision for the future."
   ],
   "stats": [
     { "value": "20+", "label": "Years" },

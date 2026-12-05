@@ -169,7 +169,7 @@ export function ContactForm() {
         <Button
           type="submit"
           disabled={status === "sending"}
-          className="h-12 rounded-full bg-clay px-6 text-base text-white hover:bg-clay/90"
+          className="h-12 rounded-full bg-teal px-6 text-base font-bold text-white hover:brightness-95"
         >
           {status === "sending" ? "Sending…" : "Send message"}
         </Button>

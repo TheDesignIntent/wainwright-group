@@ -5,15 +5,16 @@ import type { Site } from "@/lib/types";
 export const SITE_NAME = "Kat Wainwright";
 
 export const DEFAULT_DESCRIPTION =
-  "Austin broker associate Kat Wainwright (CLHMS, CRS) at Bramlett Partners. Twenty years, 700+ transactions, and straightforward advice for buyers, sellers, and investors.";
+  "Kat Wainwright, Broker, CRS at Bramlett Partners. Buy and sell in Austin, or coach with her to build your business and design your life.";
 
-export const DEFAULT_TITLE = "Kat Wainwright | Austin Real Estate";
+export const DEFAULT_TITLE =
+  "Kat Wainwright | Build Your Business. Design Your Life.";
 
 const ogImage = {
   url: "/images/og.jpg",
   width: 1200,
   height: 630,
-  alt: "Kat Wainwright, Austin broker associate at Bramlett Partners",
+  alt: "Kat Wainwright, Broker, CRS. Build Your Business. Design Your Life.",
 };
 
 export function absoluteUrl(path = "/"): string {
@@ -115,10 +116,7 @@ export function agentJsonLd(site: Site) {
         name,
       })),
     ],
-    award: [
-      "Certified Luxury Home Marketing Specialist (CLHMS)",
-      "Certified Residential Specialist (CRS)",
-    ],
+    award: ["Certified Residential Specialist (CRS)"],
     address: {
       "@type": "PostalAddress",
       streetAddress: site.brokerage.street,

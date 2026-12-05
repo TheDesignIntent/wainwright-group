@@ -7,7 +7,9 @@ import { cn } from "@/lib/utils";
 import type { Site } from "@/lib/types";
 
 const links = [
-  { href: "/#about", label: "About" },
+  { href: "/#buy-sell", label: "Buy & Sell" },
+  { href: "/coaching", label: "Coaching" },
+  { href: "/about", label: "About" },
   { href: "/listings", label: "Listings" },
   { href: "/guides", label: "Areas" },
   { href: "/blog", label: "Journal" },
@@ -28,40 +30,40 @@ export function SiteHeader({ site }: { site: Site }) {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-paper/95 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
+    <header className="sticky top-0 z-40 border-b border-sage bg-ivory/95 backdrop-blur">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-5 py-3">
         <Link
           href="/"
-          className="font-serif text-xl tracking-tight text-ink sm:text-2xl"
+          className="font-heading text-xs font-bold tracking-wide text-charcoal uppercase sm:text-base"
         >
-          Kat Wainwright
+          {site.name}
         </Link>
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-4 xl:flex" aria-label="Primary">
           {links.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm text-ink underline-offset-4 hover:underline"
+              className="text-sm text-charcoal underline-offset-4 hover:underline"
             >
               {link.label}
             </Link>
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <a
-            href={site.phoneHref}
+          <Link
+            href="/contact"
             className={cn(
               buttonVariants({
                 className:
-                  "h-10 rounded-full bg-clay px-4 text-sm text-white hover:bg-clay/90",
+                  "hidden h-10 rounded-full bg-gold px-4 text-sm font-bold text-charcoal hover:brightness-95 sm:inline-flex",
               }),
             )}
           >
-            Call
-          </a>
+            Work With Kat
+          </Link>
           <button
             type="button"
-            className="inline-flex h-10 items-center rounded-full border border-border px-4 text-sm text-ink lg:hidden"
+            className="inline-flex h-10 items-center rounded-full border border-charcoal px-4 text-sm text-charcoal xl:hidden"
             aria-expanded={open}
             aria-controls="site-menu"
             onClick={() => setOpen((value) => !value)}
@@ -73,15 +75,24 @@ export function SiteHeader({ site }: { site: Site }) {
       {open ? (
         <nav
           id="site-menu"
-          className="border-t border-border px-5 py-4 lg:hidden"
+          className="border-t border-sage px-5 py-4 xl:hidden"
           aria-label="Mobile"
         >
           <ul className="flex flex-col gap-1">
+            <li>
+              <Link
+                href="/contact"
+                className="block rounded-md px-2 py-3 text-lg font-bold text-charcoal"
+                onClick={() => setOpen(false)}
+              >
+                Work With Kat
+              </Link>
+            </li>
             {links.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="block rounded-md px-2 py-3 text-lg text-ink"
+                  className="block rounded-md px-2 py-3 text-lg text-charcoal"
                   onClick={() => setOpen(false)}
                 >
                   {link.label}
