@@ -1,0 +1,20 @@
+{
+  "address": "Blanco River",
+  "city": "Blanco",
+  "state": "TX",
+  "price": null,
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1780,
+  "acres": 6.43,
+  "status": "For Sale",
+  "videoUrl": "https://www.youtube.com/watch?v=Pf8ly3hL0_o",
+  "photos": [
+    {
+      "src": "/images/listings/blanco-river.webp",
+      "alt": "Stone Hill Country house with a metal roof on acreage along the Blanco River in Blanco, Texas. Still from the property video."
+    }
+  ],
+  "summary": "3 bedrooms, 2 bathrooms, and 1,780 square feet on 6.43 acres along the Blanco River in Blanco, Texas. Price to be determined.",
+  "description": "A 3 bedroom, 2 bathroom home with 1,780 square feet on 6.43 acres along the Blanco River in Blanco, Texas. The price has not been set. The photo is a still from the property video, which walks the land and the house. A street address is available when you inquire."
+}

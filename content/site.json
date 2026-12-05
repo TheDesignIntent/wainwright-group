@@ -1,0 +1,65 @@
+{
+  "name": "Kat Wainwright",
+  "legalName": "Kathleen Wainwright",
+  "title": "Broker Associate",
+  "designations": ["CLHMS", "CRS"],
+  "phoneDisplay": "512-484-1324",
+  "phoneHref": "tel:+15124841324",
+  "email": "kat@bramlettpartners.com",
+  "license": "561096",
+  "portrait": {
+    "src": "/images/kat-wainwright.webp",
+    "width": 1000,
+    "height": 1087,
+    "alt": "Kat Wainwright, smiling, in a black blouse"
+  },
+  "seated": {
+    "src": "/images/kat-seated.webp",
+    "width": 651,
+    "height": 870,
+    "alt": "Kat Wainwright seated on the floor of a living room"
+  },
+  "quote": "What I love most about my job is seeing my clients win. There’s no better feeling than knowing I helped someone reach their goal and make their dreams a reality.",
+  "bio": [
+    "For more than 20 years, I've helped hundreds of buyers, sellers, and investors successfully navigate one of life's biggest financial decisions. As an Associate Broker with over 700 successful transactions and more than $280 million in closed sales, I've earned a reputation for delivering exceptional results, straightforward advice, and an unwavering commitment to my clients.",
+    "My business has never been built on advertising—it has been built on relationships. The overwhelming majority of my clients come from referrals and repeat business, something I consider the highest compliment I could ever receive. When someone trusts me enough to recommend me to their family, friends, neighbors, or coworkers, I know I've done more than simply close a transaction—I’ve earned their confidence.",
+    "Austin isn't just where I work—it's home. My family has planted roots here, and over the past 20 years I've had the privilege of watching our city grow into one of the most vibrant and exciting places in the country. That local knowledge, combined with decades of market experience, allows me to help my clients make confident decisions whether they're purchasing their first home, relocating, investing, or preparing to sell.",
+    "When I'm not working with clients, you'll usually find me on a yoga mat, enjoying a great book, meeting friends or clients for coffee, spending time with my children and family, taking walks around Austin, paddling around Lady Bird Lake, or traveling with my best friend and husband, Tony."
+  ],
+  "stats": [
+    { "value": "20+", "label": "Years" },
+    { "value": "2005", "label": "Licensed since" },
+    { "value": "700+", "label": "Transactions" },
+    { "value": "$280M+", "label": "Closed" }
+  ],
+  "favoriteSpot": {
+    "name": "Neon Belly",
+    "text": "One of my favorite spots in Austin is Neon Belly. The coffee is great, the treats are delicious, and the space is beautifully designed with a true Austin feel. What I love most is the atmosphere. It's welcoming and laid-back, the kind of place where you can connect with people, unwind, and feel right at home. If you haven't been yet, it's well worth a visit!"
+  },
+  "youtube": {
+    "handle": "@austintxhomes",
+    "url": "https://www.youtube.com/@austintxhomes"
+  },
+  "socials": [
+    { "label": "Facebook", "href": "https://www.facebook.com/yourAustinrealtor" },
+    { "label": "Instagram", "href": "https://www.instagram.com/austintxhomes/" },
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/katwainwright/" },
+    { "label": "YouTube", "href": "https://www.youtube.com/@austintxhomes" }
+  ],
+  "brokerage": {
+    "name": "Bramlett Partners",
+    "street": "6850 Austin Center Blvd Suite 180",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78731",
+    "phoneDisplay": "(512) 910-7497",
+    "phoneHref": "tel:+15129107497",
+    "url": "https://bramlettpartners.com"
+  },
+  "compliance": {
+    "iabsHref": "/compliance/iabs",
+    "iabsLabel": "Texas Real Estate Commission Information About Brokerage Services",
+    "consumerHref": "https://www.trec.texas.gov/forms/consumer-protection-notice",
+    "consumerLabel": "Texas Real Estate Commission Consumer Protection Notice"
+  }
+}
