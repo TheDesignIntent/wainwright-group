@@ -1,7 +1,6 @@
 import { Landing } from "@/components/landing";
 import {
   getCauses,
-  getCoaching,
   getListings,
   getServices,
   getSite,
@@ -10,7 +9,7 @@ import {
 } from "@/lib/content";
 
 export default async function HomePage() {
-  const [site, services, testimonials, causes, listings, videos, coaching] =
+  const [site, services, testimonials, causes, listings, videos] =
     await Promise.all([
       getSite(),
       getServices(),
@@ -18,7 +17,6 @@ export default async function HomePage() {
       getCauses(),
       getListings(),
       getVideos(),
-      getCoaching(),
     ]);
 
   return (
@@ -29,7 +27,6 @@ export default async function HomePage() {
       causes={causes}
       listings={listings}
       videos={videos}
-      coaching={coaching}
     />
   );
 }

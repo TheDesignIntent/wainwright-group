@@ -5,16 +5,15 @@ import type { Site } from "@/lib/types";
 export const SITE_NAME = "Kat Wainwright";
 
 export const DEFAULT_DESCRIPTION =
-  "Kat Wainwright, Broker, CRS at Bramlett Partners. Buy and sell in Austin, or coach with her to build your business and design your life.";
+  "Kat Wainwright, Broker, CRS at Bramlett Partners. Buy and sell in Austin and the Texas Hill Country.";
 
-export const DEFAULT_TITLE =
-  "Kat Wainwright | Build Your Business. Design Your Life.";
+export const DEFAULT_TITLE = "Kat Wainwright | Austin Real Estate";
 
 const ogImage = {
   url: "/images/og.jpg",
   width: 1200,
   height: 630,
-  alt: "Kat Wainwright, Broker, CRS. Build Your Business. Design Your Life.",
+  alt: "Kat Wainwright, Broker, CRS at Bramlett Partners",
 };
 
 export function absoluteUrl(path = "/"): string {

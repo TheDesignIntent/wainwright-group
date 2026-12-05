@@ -26,16 +26,11 @@ export default async function AboutPage() {
           className="aspect-[4/5] w-full rounded-md object-cover object-top"
         />
         <p className="mt-4 text-sm text-charcoal">
-          {site.positioning}
-          <br />
           {site.title}, {site.designations.join(", ")} · {site.brokerage.name}
         </p>
       </div>
       <div>
-        <p className="font-heading text-sm font-bold tracking-wide text-charcoal">
-          {site.tagline}
-        </p>
-        <h1 className="mt-3 font-heading text-4xl leading-tight font-bold text-charcoal sm:text-5xl">
+        <h1 className="font-heading text-4xl leading-tight font-bold text-charcoal sm:text-5xl">
           {about.heading}
         </h1>
         <div className="mt-8 space-y-5 text-base leading-8 text-charcoal">
@@ -51,10 +46,10 @@ export default async function AboutPage() {
             Buy &amp; Sell with Kat
           </Link>
           <Link
-            href="/coaching"
-            className="inline-flex min-h-12 items-center justify-center rounded-full border border-charcoal px-6 text-base font-bold text-charcoal"
+            href="/contact"
+            className="inline-flex min-h-12 items-center justify-center rounded-full bg-gold px-6 text-base font-bold text-charcoal"
           >
-            Coaching for Agents
+            Work With Kat
           </Link>
         </p>
       </div>

@@ -118,50 +118,11 @@ export type AboutPage = {
   paragraphs: string[];
 };
 
-export type CoachingOffer = {
-  title: string;
-  summary: string;
-  premium: boolean;
-  href: string;
-  todo: string;
-};
-
-export type CoachingProduct = {
-  title: string;
-  href: string;
-  todo: string;
-};
-
-export type Coaching = {
-  positioning: string;
-  tagline: string;
-  heading: string;
-  intro: string;
-  mission: string;
-  promise: string;
-  values: { name: string; text: string }[];
-  sessions: CoachingOffer[];
-  guide: {
-    title: string;
-    text: string;
-    label: string;
-    href: string;
-    todo: string;
-  };
-  products: CoachingProduct[];
-  community: {
-    name: string;
-    description: string;
-    label: string;
-    href: string;
-    todo: string;
-  };
-  note: {
-    heading: string;
-    lead: string;
-    paragraphs: string[];
-    footnote: string;
-  };
+export type Partner = {
+  name: string;
+  role: string;
+  url: string;
+  note: string;
 };
 
 export type Video = {

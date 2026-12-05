@@ -8,7 +8,6 @@ import type { Site } from "@/lib/types";
 
 const links = [
   { href: "/#buy-sell", label: "Buy & Sell" },
-  { href: "/coaching", label: "Coaching" },
   { href: "/about", label: "About" },
   { href: "/listings", label: "Listings" },
   { href: "/guides", label: "Areas" },
@@ -31,6 +30,12 @@ export function SiteHeader({ site }: { site: Site }) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-sage bg-ivory/95 backdrop-blur">
+      <Link
+        href="/partners"
+        className="flex min-h-11 w-full items-center justify-center bg-teal px-5 text-sm font-bold tracking-wide text-white hover:brightness-95"
+      >
+        Trusted Partners
+      </Link>
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-5 py-3">
         <Link
           href="/"

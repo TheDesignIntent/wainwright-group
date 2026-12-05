@@ -31,7 +31,22 @@ npm start
 
 The filename (without the extension) is the URL slug. Copy a sample file, rename it, and fill in the fields. Restart the dev server if a new file does not show up.
 
-Shared facts (bio excerpt, phone, stats, brokerage, footer links, tagline) live in `content/site.json`. The full biography is `content/about.json`. Coaching sessions, the free guide, ebooks, and the community link are `content/coaching.json`. Empty `href` values are intentional until the Stan Store or Calendly URLs are pasted in. Each empty link has a `todo` field. Services, testimonials, and causes are the JSON files next to `site.json`.
+Shared facts live in `content/site.json`. The full biography is `content/about.json`. Trusted partners are `content/partners.json` (the top bar links to `/partners`). Services, testimonials, and causes are the JSON files next to `site.json`.
+
+### Add a trusted partner
+
+Add an object to the array in `content/partners.json`:
+
+```json
+{
+  "name": "Example Lending",
+  "role": "Lender",
+  "url": "https://example.com",
+  "note": "One sentence on how Kat works with them."
+}
+```
+
+`url` and `note` can be empty strings.
 
 ### Add a listing
 

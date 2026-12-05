@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ContactSection } from "@/components/contact-section";
-import { ActionLink } from "@/components/brand-actions";
 import { buttonVariants } from "@/components/ui/button";
 import {
   formatAcres,
@@ -11,15 +10,7 @@ import {
   listingPlace,
 } from "@/lib/format";
 import { cn } from "@/lib/utils";
-import type {
-  Cause,
-  Coaching,
-  Listing,
-  Service,
-  Site,
-  Testimonial,
-  Video,
-} from "@/lib/types";
+import type { Cause, Listing, Service, Site, Testimonial, Video } from "@/lib/types";
 
 export function Landing({
   site,
@@ -28,7 +19,6 @@ export function Landing({
   causes,
   listings,
   videos,
-  coaching,
 }: {
   site: Site;
   services: Service[];
@@ -36,7 +26,6 @@ export function Landing({
   causes: Cause[];
   listings: Listing[];
   videos: Video[];
-  coaching: Coaching;
 }) {
   const featured = listings.find((listing) => listing.status === "For Sale") ?? listings[0];
   const [leadVideo, ...moreVideos] = videos;
@@ -48,21 +37,17 @@ export function Landing({
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-12 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-20">
           <div>
             <p className="font-heading text-sm font-bold tracking-wide text-charcoal">
-              {site.positioning}
+              Austin · Texas Hill Country
             </p>
             <h1 className="mt-4 font-heading text-4xl leading-tight font-bold tracking-wide text-charcoal uppercase sm:text-6xl">
               {site.name}
             </h1>
-            <p className="mt-4 font-heading text-xl font-bold text-charcoal sm:text-2xl">
-              {site.tagline}
-            </p>
-            <p className="mt-3 text-lg text-charcoal">
+            <p className="mt-4 text-lg text-charcoal">
               {credential} · {site.brokerage.name}
             </p>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-charcoal">
               Buy and sell in Austin with a broker who has been licensed since
-              2005. If you are an agent, come build a business that leaves room
-              for your life.
+              2005.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link
@@ -77,16 +62,15 @@ export function Landing({
                 Buy &amp; Sell with Kat
               </Link>
               <Link
-                href="/coaching"
+                href="/contact"
                 className={cn(
                   buttonVariants({
-                    variant: "outline",
                     className:
-                      "h-auto min-h-12 whitespace-normal rounded-full border-charcoal bg-ivory px-6 py-3 text-center text-base font-bold text-charcoal",
+                      "h-auto min-h-12 whitespace-normal rounded-full bg-gold px-6 py-3 text-center text-base font-bold text-charcoal hover:brightness-95",
                   }),
                 )}
               >
-                Coaching for Agents
+                Work With Kat
               </Link>
             </div>
             <p className="mt-4 text-sm text-charcoal">
@@ -330,53 +314,6 @@ export function Landing({
             {site.favoriteSpot.name}
           </h2>
           <p className="mt-6 text-lg leading-8">{site.favoriteSpot.text}</p>
-        </div>
-      </section>
-
-      <section id="coaching" className="scroll-mt-20 border-t border-sage">
-        <div className="mx-auto max-w-6xl px-5 py-16 sm:py-24">
-          <p className="text-sm font-bold tracking-wide text-charcoal uppercase">
-            Coaching for Agents
-          </p>
-          <h2 className="mt-3 font-heading text-4xl font-bold text-charcoal sm:text-5xl">
-            {coaching.heading}
-          </h2>
-          <p className="mt-4 max-w-2xl font-heading text-xl font-bold text-charcoal">
-            {coaching.tagline}
-          </p>
-          <p className="mt-4 max-w-2xl text-lg leading-8 text-charcoal">
-            {coaching.intro}
-          </p>
-          <ul className="mt-10 grid gap-5 md:grid-cols-2">
-            {coaching.sessions.map((session) => (
-              <li
-                key={session.title}
-                className={
-                  session.premium
-                    ? "flex flex-col rounded-md border border-gold bg-ivory p-6"
-                    : "flex flex-col rounded-md border border-sage bg-ivory p-6"
-                }
-              >
-                <h3 className="font-heading text-2xl leading-snug font-bold text-charcoal">
-                  {session.title}
-                </h3>
-                <p className="mt-3 flex-1 text-base leading-7 text-charcoal">
-                  {session.summary}
-                </p>
-                <div className="mt-6">
-                  <ActionLink href={session.href} premium={session.premium}>
-                    Book
-                  </ActionLink>
-                </div>
-              </li>
-            ))}
-          </ul>
-          <Link
-            href="/coaching"
-            className="mt-8 inline-block font-bold text-charcoal underline decoration-teal underline-offset-4"
-          >
-            Mission, guides, and community
-          </Link>
         </div>
       </section>
 

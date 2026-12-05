@@ -4,10 +4,10 @@ import matter from "gray-matter";
 import type {
   AboutPage,
   Cause,
-  Coaching,
   Guide,
   Listing,
   ListingPhoto,
+  Partner,
   Post,
   Service,
   Site,
@@ -195,9 +195,9 @@ export async function getAbout(): Promise<AboutPage> {
   return readJson<AboutPage>("about.json");
 }
 
-export async function getCoaching(): Promise<Coaching> {
+export async function getPartners(): Promise<Partner[]> {
   "use cache";
-  return readJson<Coaching>("coaching.json");
+  return readJson<Partner[]>("partners.json");
 }
 
 export async function getServices(): Promise<Service[]> {
