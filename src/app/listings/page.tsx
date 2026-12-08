@@ -19,12 +19,12 @@ export default async function ListingsPage() {
       <PageIntro
         eyebrow="Listings"
         title="Houses with a story and a street."
-        lede="Each home is a file in content/listings. This page lists whatever is there, starting with the Blanco River acreage."
+        lede="Homes Kat is representing now, including acreage on the Blanco River."
       />
       <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
         {listings.length === 0 ? (
           <p className="text-muted-foreground">
-            No listings yet. Add a JSON file under content/listings.
+            Nothing is posted publicly right now. Call Kat if you want to hear what she is working on.
           </p>
         ) : (
           <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

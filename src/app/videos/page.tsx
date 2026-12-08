@@ -20,7 +20,7 @@ export default async function VideosPage() {
       <PageIntro
         eyebrow="Videos"
         title="Tours, and the occasional hello."
-        lede={`Latest from ${site.youtube.handle}. Add another video by dropping a JSON file in content/videos.`}
+        lede={`Latest from ${site.youtube.handle}.`}
       />
       <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
         <p className="mb-8">
@@ -35,7 +35,7 @@ export default async function VideosPage() {
         </p>
         {videos.length === 0 ? (
           <p className="text-muted-foreground">
-            No videos yet. Add a JSON file under content/videos.
+            New tours will show up here as Kat films them.
           </p>
         ) : (
           <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">

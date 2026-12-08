@@ -19,12 +19,12 @@ export default async function GuidesPage() {
       <PageIntro
         eyebrow="Areas"
         title="Places worth knowing before you tour."
-        lede="Start with Bee Cave. Round Rock, Blanco, and the wider Hill Country are the next guides to write. Each one is a markdown file."
+        lede="A little local knowledge goes a long way before you tour. These are the Central Texas neighborhoods Kat knows well."
       />
       <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
         {guides.length === 0 ? (
           <p className="text-muted-foreground">
-            No guides yet. Add a markdown file under content/guides.
+            Neighborhood notes are on the way. Ask Kat if you want a head start on a specific area.
           </p>
         ) : (
           <ul className="grid gap-6 sm:grid-cols-2">

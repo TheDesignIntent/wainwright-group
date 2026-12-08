@@ -71,7 +71,7 @@ export default async function ListingPage({ params }: Props) {
           />
         ) : (
           <div className="flex aspect-[16/9] items-center justify-center px-6 text-center text-ink">
-            Photo placeholder. Add photos to this listing file.
+            Photos of this home are on the way.
           </div>
         )}
       </div>

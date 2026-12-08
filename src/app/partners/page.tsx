@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageIntro } from "@/components/page-intro";
 import { getPartners } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
@@ -18,14 +19,23 @@ export default async function PartnersPage() {
       <PageIntro
         eyebrow="Trusted partners"
         title="People Kat sends her clients to."
-        lede="Lenders, inspectors, and the other professionals who help a move go smoothly. Names are added in content/partners.json."
+        lede="The lenders, inspectors, title companies, and other pros Kat trusts when a client needs more than a house."
       />
       <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
         {partners.length === 0 ? (
-          <p className="max-w-xl text-base leading-8 text-charcoal">
-            The list is empty for now. When you are ready, add each partner’s
-            name, role, website, and a short note.
-          </p>
+          <div className="max-w-xl">
+            <p className="text-lg leading-8 text-charcoal">
+              Kat works with a hand-picked network of lenders, inspectors,
+              title companies, and other pros, and she is happy to make an
+              introduction.
+            </p>
+            <Link
+              href="/contact"
+              className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-gold px-6 text-base font-bold text-charcoal"
+            >
+              Work With Kat
+            </Link>
+          </div>
         ) : (
           <ul className="grid gap-6 sm:grid-cols-2">
             {partners.map((partner) => (

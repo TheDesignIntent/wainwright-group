@@ -33,7 +33,7 @@ export function ListingCard({ listing }: { listing: Listing }) {
             />
           ) : (
             <div className="flex h-full items-center justify-center px-6 text-center text-sm text-ink">
-              Photo placeholder. Add images in this listing’s photos array.
+              Photos of this home are on the way.
             </div>
           )}
         </div>

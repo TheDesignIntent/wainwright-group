@@ -37,7 +37,7 @@ export function Landing({
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-12 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-20">
           <div>
             <p className="font-heading text-sm font-bold tracking-wide text-charcoal">
-              Austin · Texas Hill Country
+              Central Texas
             </p>
             <h1 className="mt-4 font-heading text-4xl leading-tight font-bold tracking-wide text-charcoal uppercase sm:text-6xl">
               {site.name}
@@ -49,18 +49,7 @@ export function Landing({
               Buy and sell in Austin with a broker who has been licensed since
               2005.
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <Link
-                href="/#buy-sell"
-                className={cn(
-                  buttonVariants({
-                    className:
-                      "h-auto min-h-12 whitespace-normal rounded-full bg-teal px-6 py-3 text-center text-base font-bold text-white hover:brightness-95",
-                  }),
-                )}
-              >
-                Buy &amp; Sell with Kat
-              </Link>
+            <div className="mt-8">
               <Link
                 href="/contact"
                 className={cn(
@@ -169,19 +158,18 @@ export function Landing({
           <h2 className="mt-3 max-w-xl font-heading text-4xl font-bold tracking-tight text-charcoal sm:text-5xl">
             Buyers, sellers, investors, relocation, and veterans.
           </h2>
-          <ol className="mt-10 grid gap-px overflow-hidden rounded-md border border-border bg-border sm:grid-cols-2 lg:grid-cols-5">
-            {services.map((service, index) => (
-              <li key={service.title} className="bg-background p-5">
-                <p className="font-serif text-sm text-clay">
-                  {String(index + 1).padStart(2, "0")}
-                </p>
-                <h3 className="mt-3 font-serif text-2xl text-ink">{service.title}</h3>
-                <p className="mt-3 text-sm leading-6 text-muted-foreground">
+          <ul className="mt-16 grid gap-x-12 gap-y-14 sm:grid-cols-2 lg:grid-cols-5">
+            {services.map((service) => (
+              <li key={service.title}>
+                <h3 className="font-heading text-2xl font-bold text-charcoal">
+                  {service.title}
+                </h3>
+                <p className="mt-4 text-base leading-7 text-charcoal">
                   {service.text}
                 </p>
               </li>
             ))}
-          </ol>
+          </ul>
         </div>
       </section>
 
@@ -298,8 +286,8 @@ export function Landing({
               </ul>
             </div>
           ) : (
-            <p className="mt-8 text-muted-foreground">
-              New videos will show up here when a file is added under content/videos.
+            <p className="mt-8 text-charcoal">
+              New tours will show up here as Kat films them.
             </p>
           )}
         </div>
@@ -348,7 +336,7 @@ function FeaturedListing({ listing }: { listing: Listing }) {
           />
         ) : (
           <span className="flex h-full items-center justify-center px-6 text-center text-sm text-ink">
-            Photo placeholder. Add images in this listing’s photos array.
+            Photos of this home are on the way.
           </span>
         )}
       </Link>

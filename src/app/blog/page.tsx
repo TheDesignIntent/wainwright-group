@@ -20,12 +20,12 @@ export default async function BlogPage() {
       <PageIntro
         eyebrow="Journal"
         title="Notes on the market, without the noise."
-        lede="Market updates live here as markdown. The first one is about how Kat reads Austin before she talks numbers."
+        lede="How Kat reads the Austin market before she talks numbers."
       />
       <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
         {posts.length === 0 ? (
           <p className="text-muted-foreground">
-            No posts yet. Add a markdown file under content/posts.
+            New notes will show up here. Until then, call Kat if you want a current read on a neighborhood.
           </p>
         ) : (
           <ul className="max-w-2xl divide-y divide-border">

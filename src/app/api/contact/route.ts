@@ -150,7 +150,7 @@ export async function POST(request: Request) {
       ok: false,
       code: "not_configured",
       error:
-        "This form is not connected to email yet. Call 512-484-1324 or email kat@bramlettpartners.com.",
+        "Please call 512-484-1324 or email kat@bramlettpartners.com, and Kat will take it from there.",
     },
     { status: 503 },
   );

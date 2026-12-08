@@ -31,7 +31,7 @@ npm start
 
 The filename (without the extension) is the URL slug. Copy a sample file, rename it, and fill in the fields. Restart the dev server if a new file does not show up.
 
-Shared facts live in `content/site.json`. The full biography is `content/about.json`. Trusted partners are `content/partners.json` (the top bar links to `/partners`). Services, testimonials, and causes are the JSON files next to `site.json`.
+Shared facts live in `content/site.json`. The full biography is `content/about.json`. Trusted partners are `content/partners.json` (the nav links to `/partners`). Services, testimonials, and causes are the JSON files next to `site.json`.
 
 ### Add a trusted partner
 
