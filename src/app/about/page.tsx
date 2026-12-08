@@ -38,13 +38,7 @@ export default async function AboutPage() {
             <p key={paragraph.slice(0, 32)}>{paragraph}</p>
           ))}
         </div>
-        <p className="mt-10 flex flex-col gap-3 sm:flex-row">
-          <Link
-            href="/#buy-sell"
-            className="inline-flex min-h-12 items-center justify-center rounded-full bg-teal px-6 text-base font-bold text-white"
-          >
-            Buy &amp; Sell with Kat
-          </Link>
+        <p className="mt-10">
           <Link
             href="/contact"
             className="inline-flex min-h-12 items-center justify-center rounded-full bg-gold px-6 text-base font-bold text-charcoal"
